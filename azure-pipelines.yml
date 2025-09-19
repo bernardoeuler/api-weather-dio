@@ -7,3 +7,10 @@ pool:
 steps:
 - script: echo Hello, world!
   displayName: 'Run a one-line script'
+
+- task: Docker@2
+  inputs:
+    containerRegistry: 'ACR API Weather 001'
+    repository: 'api-weather'
+    command: 'buildAndPush'
+    Dockerfile: '**/Dockerfile'
