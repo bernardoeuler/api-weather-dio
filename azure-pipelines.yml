@@ -2,7 +2,7 @@ trigger:
 - main
 
 pool:
-  name: 'Dio Pool'
+  name: 'AzureVM'
 
 steps:
 - script: echo Hello, world!
