@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# Git files
+.git
+.gitignore
+
+# Docker-related
+Dockerfile
+docker-compose.yml
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Secrets
+*.env
+*.key
+*.pem
+
